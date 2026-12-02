@@ -14,12 +14,10 @@ window light. The kitten's soft amber eyes look out at the viewer while the
 duckling naps tucked under its chin — one tender moment, uncluttered, that
 reads at a glance.
 
-The image was generated in the build session, chosen over two other
+The image was generated in the build session and chosen over two other
 candidates (a wider basket framing of the same pair, and a blep kitten with
-a daisy crown and plush fish) by a three-model mock-judge panel applying the
-competition's own judge brief. The winner scored 88/100 with both outside
-panelists and won its head-to-head games with the real judge model,
-z-ai/glm-5.3-flash.
+a daisy crown and plush fish) by a mock-judge panel applying the
+competition's own judge brief.
 
 ## How the entry works
 
